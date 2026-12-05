@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+out/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
